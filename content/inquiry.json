@@ -1,0 +1,30 @@
+{
+  "eyebrow": "Technical Intake",
+  "title": "Start a Project or Request a Quote",
+  "subtitle": "Share your drawings, target volumes, or partnership scope. Our engineering team responds within 2 business days.",
+  "intentPills": [
+    "R&D / Prototyping",
+    "Contract Manufacturing",
+    "Product RFQ",
+    "Import / Export",
+    "Joint Venture"
+  ],
+  "fields": {
+    "nameLabel": "Full Name",
+    "namePlaceholder": "e.g., Tunde Adeyemi",
+    "emailLabel": "Work Email",
+    "emailPlaceholder": "name@company.com",
+    "companyLabel": "Company / Organization",
+    "companyPlaceholder": "Company Ltd",
+    "volumeLabel": "Estimated Volume / Scope",
+    "volumePlaceholder": "e.g., 500 units/quarter, or 1 prototype batch",
+    "messageLabel": "Technical Summary",
+    "messagePlaceholder": "Describe materials, tolerances, target timeline, or link to CAD/spec docs..."
+  },
+  "submitLabel": "Submit Inquiry",
+  "submittingLabel": "Submitting...",
+  "confirmation": {
+    "title": "Inquiry Received",
+    "message": "Thank you for reaching out to Bold Engineering Manufacturing Ltd. An engineer will review your technical brief and follow up shortly."
+  }
+}
