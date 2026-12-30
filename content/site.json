@@ -1,0 +1,30 @@
+{
+  "brandName": "Bold Engineering Manufacturing Ltd",
+  "shortName": "Bold Engineering",
+  "tagline": "Engineering design, R&D, multi-material manufacturing, and industrial trade.",
+  "logoMarkPath": "/images/brand/logo-mark.svg",
+  "logoWordmarkPath": "/images/brand/logo-wordmark.svg",
+  "faviconPath": "/images/brand/favicon.ico",
+  "ogImagePath": "/images/brand/og-share.jpg",
+  "contact": {
+    "email": "hello@boldengineering.example",
+    "phone": "",
+    "address": ""
+  },
+  "nav": [
+    { "label": "Overview", "href": "/" },
+    { "label": "Capabilities", "href": "/capabilities" },
+    { "label": "Products", "href": "/products" },
+    { "label": "RFQ", "href": "/#inquiry" }
+  ],
+  "footerLinks": [
+    { "label": "Capabilities", "href": "/capabilities" },
+    { "label": "Products", "href": "/products" },
+    { "label": "Capability Brief (PDF)", "href": "/docs/capability-brief.pdf" }
+  ],
+  "seo": {
+    "titleTemplate": "%s | Bold Engineering Manufacturing Ltd",
+    "defaultTitle": "Bold Engineering Manufacturing Ltd",
+    "defaultDescription": "Product design, R&D, multi-material manufacturing, assembly, import/export, and industrial joint ventures."
+  }
+}
