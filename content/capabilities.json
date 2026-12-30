@@ -1,0 +1,50 @@
+{
+  "pageTitle": "Capabilities",
+  "pageSubtitle": "End-to-end engineering, multi-material manufacturing, global trade, and industrial partnerships.",
+  "pillars": [
+    {
+      "id": "rd-validation",
+      "title": "R&D & Product Engineering",
+      "summary": "First-principles mechanical design, prototyping, testing, and manufacturability validation.",
+      "image": "/images/capabilities/rd-validation.webp",
+      "highlights": [
+        "Concept to CAD & technical drawings",
+        "Design for Manufacturing & Assembly (DFMA)",
+        "Functional prototyping & failure analysis"
+      ]
+    },
+    {
+      "id": "manufacturing-assembly",
+      "title": "Multi-Material Manufacturing & Assembly",
+      "summary": "Precision fabrication across metals, polymers, and composites with controlled sub-assembly workflows.",
+      "image": "/images/capabilities/manufacturing-line.webp",
+      "highlights": [
+        "CNC machining, sheet metal, and polymer processing",
+        "Electro-mechanical & structural sub-assemblies",
+        "Batch traceability & incoming/outgoing QA"
+      ]
+    },
+    {
+      "id": "global-trade",
+      "title": "Import / Export & Sourcing",
+      "summary": "Reliable procurement of raw materials, specialized tooling, and finished industrial goods across borders.",
+      "image": "/images/capabilities/global-trade.webp",
+      "highlights": [
+        "Vendor qualification & material certification",
+        "Export-ready packaging & documentation",
+        "Cross-border industrial logistics coordination"
+      ]
+    },
+    {
+      "id": "partnerships",
+      "title": "Industrial Contracts & Joint Ventures",
+      "summary": "Structured contract manufacturing, co-development programs, and long-term supply agreements.",
+      "image": "/images/capabilities/partnerships.webp",
+      "highlights": [
+        "Dedicated production lines & SLA-backed supply",
+        "Joint venture technical execution",
+        "Confidential IP & NDA-governed programs"
+      ]
+    }
+  ]
+}
