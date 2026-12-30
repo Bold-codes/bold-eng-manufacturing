@@ -1,0 +1,57 @@
+{
+  "tocLabel": "Engineering Methodology",
+  "previewImages": {
+    "feaCfd": "/images/methodology/fea-cfd-preview.webp",
+    "toleranceStackup": "/images/methodology/tolerance-stackup.webp"
+  },
+  "methods": [
+    {
+      "code": "DOE",
+      "title": "Design of Experiments",
+      "summary": "Structured multi-factor testing to isolate critical process variables and optimize yield before scale-up."
+    },
+    {
+      "code": "FMEA",
+      "title": "Failure Mode & Effects Analysis",
+      "summary": "Systematic risk ranking across design (DFMEA) and process (PFMEA) stages to eliminate high-severity defects early."
+    },
+    {
+      "code": "GR&R",
+      "title": "Gage Repeatability & Reproducibility",
+      "summary": "Measurement system validation ensuring inspection gauges and operators deliver consistent, trustworthy dimensional data."
+    },
+    {
+      "code": "TA",
+      "title": "Tolerance Analysis & Stack-Up",
+      "summary": "Worst-case and statistical RSS stack-up modeling to guarantee fit, function, and interchangeability across assemblies."
+    },
+    {
+      "code": "FEA",
+      "title": "Finite Element Analysis",
+      "summary": "Structural, modal, and thermal simulation to validate stress margins, deflection limits, and fatigue life."
+    },
+    {
+      "code": "CFD",
+      "title": "Computational Fluid Dynamics",
+      "summary": "Flow, pressure-drop, and heat-transfer modeling for enclosures, manifolds, and thermal management systems."
+    }
+  ],
+  "deliverables": [
+    {
+      "title": "DFM / DFA Report",
+      "description": "Manufacturability review with material, tooling, and tolerance recommendations."
+    },
+    {
+      "title": "Control Plan & PFMEA",
+      "description": "Risk-mitigated inspection points, sampling frequencies, and reaction plans."
+    },
+    {
+      "title": "First Article Inspection (FAI)",
+      "description": "Full dimensional verification and material certification pack on initial runs."
+    },
+    {
+      "title": "Simulation & Test Summary",
+      "description": "Consolidated FEA/CFD plots, load assumptions, and physical validation logs."
+    }
+  ]
+}
