@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#11161f"/>
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1e293b" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="500" fill="url(#grid)" opacity="0.7"/>
+  <rect x="190" y="160" width="420" height="190" rx="12" fill="#0e131b" stroke="#3b82f6" stroke-width="2.5"/>
+  <rect x="240" y="115" width="75" height="45" rx="6" fill="#171e2a" stroke="#60a5fa" stroke-width="2"/>
+  <rect x="362" y="115" width="75" height="45" rx="6" fill="#171e2a" stroke="#60a5fa" stroke-width="2"/>
+  <rect x="485" y="115" width="75" height="45" rx="6" fill="#171e2a" stroke="#60a5fa" stroke-width="2"/>
+  <circle cx="277" cy="255" r="26" stroke="#93c5fd" stroke-width="2"/>
+  <circle cx="400" cy="255" r="26" stroke="#93c5fd" stroke-width="2"/>
+  <circle cx="522" cy="255" r="26" stroke="#93c5fd" stroke-width="2"/>
+  <text x="48" y="64" fill="#93c5fd" font-family="ui-monospace, monospace" font-size="14">SKU // HYD-MANIFOLD-BLK</text>
+</svg>
