@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" fill="none">
+  <rect width="1200" height="630" fill="#0a0d12"/>
+  <defs>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#1e293b" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="630" fill="url(#grid)" opacity="0.6"/>
+  <rect x="48" y="48" width="1104" height="534" rx="20" fill="#11161f" fill-opacity="0.85" stroke="#252f3f" stroke-width="2"/>
+  <rect x="96" y="120" width="72" height="72" rx="14" fill="#171e2a" stroke="#3b82f6" stroke-width="2"/>
+  <path d="M116 138h18c8 0 12.5 4 12.5 10.7 0 4.5-2.5 7.6-6.3 9 5 1.2 8 4.7 8 9.9 0 7.3-5.4 11.4-14 11.4h-18.2V138zm9 15.8h8.4c2.9 0 4.7-1.4 4.7-3.9s-1.8-3.9-4.7-3.9H125v7.8zm0 17.4h9c3.4 0 5.4-1.6 5.4-4.6s-2-4.6-5.4-4.6h-9v9.2z" fill="#3b82f6"/>
+  <text x="96" y="275" fill="#f1f5f9" font-family="ui-sans-serif, system-ui, sans-serif" font-size="56" font-weight="700" letter-spacing="-1">Bold Engineering</text>
+  <text x="96" y="340" fill="#f1f5f9" font-family="ui-sans-serif, system-ui, sans-serif" font-size="56" font-weight="700" letter-spacing="-1">Manufacturing Ltd</text>
+  <text x="96" y="410" fill="#94a3b8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="26">Precision Engineering · Industrial Manufacturing · Technical Trade</text>
+  <rect x="96" y="470" width="220" height="44" rx="22" fill="#3b82f6" fill-opacity="0.15" stroke="#3b82f6" stroke-opacity="0.5"/>
+  <text x="122" y="499" fill="#93c5fd" font-family="ui-monospace, monospace" font-size="18">CAD → DFM → QA → SCALE</text>
+</svg>
