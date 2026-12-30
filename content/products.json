@@ -1,0 +1,54 @@
+{
+  "pageTitle": "Products & Assemblies",
+  "pageSubtitle": "Engineered components, sub-assemblies, and configurable industrial platforms.",
+  "categories": [
+    "All",
+    "Structural Assemblies",
+    "Machined Components",
+    "Enclosures & Housings"
+  ],
+  "items": [
+    {
+      "slug": "precision-structural-bracket",
+      "name": "Precision Structural Bracket Series",
+      "category": "Structural Assemblies",
+      "status": "In Production",
+      "summary": "High-stiffness CNC-machined and anodized mounting brackets engineered for industrial automation rigs.",
+      "image": "/images/products/precision-structural-bracket.webp",
+      "specs": [
+        { "label": "Material", "value": "6061-T6 Aluminum / Mild Steel" },
+        { "label": "Tolerance", "value": "±0.05 mm (critical datums)" },
+        { "label": "Finish", "value": "Type II Anodized / Powder Coat" },
+        { "label": "Lead Time", "value": "2–4 weeks" }
+      ]
+    },
+    {
+      "slug": "ip65-industrial-enclosure",
+      "name": "IP65 Modular Control Enclosure",
+      "category": "Enclosures & Housings",
+      "status": "Configurable",
+      "summary": "Sealed sheet-metal and gasketed enclosure system for harsh factory-floor electronics and telemetry.",
+      "image": "/images/products/ip65-industrial-enclosure.webp",
+      "specs": [
+        { "label": "Ingress Rating", "value": "IP65" },
+        { "label": "Material", "value": "1.5 mm Cold-Rolled Steel / SS304" },
+        { "label": "Thermal Option", "value": "Passive heatsink or filtered fan" },
+        { "label": "Compliance", "value": "Custom cutout & mounting rail ready" }
+      ]
+    },
+    {
+      "slug": "custom-drive-shaft-coupling",
+      "name": "Custom Drive Shaft & Coupling Assembly",
+      "category": "Machined Components",
+      "status": "Made to Order",
+      "summary": "Balanced rotary transmission shafts and keyed couplings designed for continuous-duty industrial drives.",
+      "image": "/images/products/custom-drive-shaft-coupling.webp",
+      "specs": [
+        { "label": "Material", "value": "4140 Alloy Steel" },
+        { "label": "Concentricity", "value": "≤0.02 mm TIR" },
+        { "label": "Heat Treatment", "value": "Quenched & tempered (optional)" },
+        { "label": "Inspection", "value": "100% critical dimension report" }
+      ]
+    }
+  ]
+}
