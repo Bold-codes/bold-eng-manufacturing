@@ -1,0 +1,42 @@
+{
+  "hero": {
+    "eyebrow": "Industrial Engineering & Manufacturing",
+    "title": "From first-principles design to scalable production.",
+    "subtitle": "Bold Engineering Manufacturing Ltd delivers product engineering, R&D validation, multi-material fabrication, assembly, and industrial trade partnerships.",
+    "primaryCta": {
+      "label": "Start an RFQ",
+      "href": "#inquiry"
+    },
+    "secondaryCta": {
+      "label": "Explore Capabilities",
+      "href": "/capabilities"
+    },
+    "statusPills": [
+      "R&D & Prototyping",
+      "Multi-Material Manufacturing",
+      "Assembly & QA",
+      "Import / Export & JVs"
+    ],
+    "schematicImage": "/images/home/hero-schematic.webp",
+    "pipelineImage": "/images/home/pipeline-diagram.webp"
+  },
+  "sections": {
+    "capabilitiesTitle": "Core Capabilities",
+    "capabilitiesSubtitle": "Four integrated pillars covering concept engineering through global fulfillment.",
+    "methodologyTitle": "Engineering Methodology",
+    "methodologySubtitle": "Structured validation and statistical rigor built into every production run.",
+    "deliverablesTitle": "Standard Audit Deliverables",
+    "inquiryTitle": "Request for Quote / Partnership Inquiry"
+  },
+  "toc": [
+    { "id": "overview", "label": "Overview" },
+    { "id": "capabilities", "label": "Capabilities" },
+    { "id": "methodology", "label": "Methodology" },
+    { "id": "deliverables", "label": "Deliverables" },
+    { "id": "inquiry", "label": "Inquiry / RFQ" }
+  ],
+  "seo": {
+    "title": "Bold Engineering Manufacturing Ltd",
+    "description": "Engineering design, R&D, multi-material manufacturing, assembly, import/export, and industrial contracts."
+  }
+}
